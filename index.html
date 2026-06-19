@@ -8,7 +8,50 @@
 
 <body>
     <script>
-
+        let computerchoice;
+        let userchoice;
+        function getcomputerchoice(){
+            return Math.floor(Math.random()*3);
+        }
+        switch(getcomputerchoice()){
+            case 0:
+            {
+                computerchoice = "Rock";
+                break;
+            }
+            case 1:
+            {
+                computerchoice = "Paper";
+                break;
+            }
+            case 2:
+            {
+                computerchoice = "Scissors";
+                break;
+            }
+        }
+        userchoice = prompt("Enter your choice: ");
+        if(userchoice==computerchoice){
+            console.log("Its a draw");
+        }
+        else if(userchoice=="Rock" && computerchoice=="Scissors"){
+            console.log("You win");
+        }
+        else if(userchoice=="Rock" && computerchoice=="Paper"){
+            console.log("You lose");
+        }
+        else if(userchoice=="Paper" && computerchoice=="Rock"){
+            console.log("You win");
+        }
+        else if(userchoice=="Paper" && computerchoice=="Scissors"){
+            console.log("You lose");
+        }
+        else if(userchoice =="Scissors" && computerchoice=="Rock"){
+            console.log("You lose0");
+        }
+        else if(userchoice=="Scissors" && computerchoice== "Paper"){
+            console.log("You win");
+        }
     </script>
 </body>
 
