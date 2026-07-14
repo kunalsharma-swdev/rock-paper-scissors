@@ -4,55 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <title>Rock Paper scissors</title>
+    <script src="./rps-js.js" defer></script>
+    <link href="./styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <script>
-        let computerchoice;
-        let userchoice;
-        function getcomputerchoice(){
-            return Math.floor(Math.random()*3);
-        }
-        switch(getcomputerchoice()){
-            case 0:
-            {
-                computerchoice = "Rock";
-                break;
-            }
-            case 1:
-            {
-                computerchoice = "Paper";
-                break;
-            }
-            case 2:
-            {
-                computerchoice = "Scissors";
-                break;
-            }
-        }
-        userchoice = prompt("Enter your choice: ");
-        if(userchoice==computerchoice){
-            console.log("Its a draw");
-        }
-        else if(userchoice=="Rock" && computerchoice=="Scissors"){
-            console.log("You win");
-        }
-        else if(userchoice=="Rock" && computerchoice=="Paper"){
-            console.log("You lose");
-        }
-        else if(userchoice=="Paper" && computerchoice=="Rock"){
-            console.log("You win");
-        }
-        else if(userchoice=="Paper" && computerchoice=="Scissors"){
-            console.log("You lose");
-        }
-        else if(userchoice =="Scissors" && computerchoice=="Rock"){
-            console.log("You lose0");
-        }
-        else if(userchoice=="Scissors" && computerchoice== "Paper"){
-            console.log("You win");
-        }
-    </script>
+    <div class="heading-box">
+        <h1 class="heading">Rock Paper Scissors</h1>
+    </div>
+    <div class="main-box">
+        <!-- <div class="main-head">
+            <h3 class="main-heading">Make Your Choice</h3>
+        </div> -->
+    </div>
+
 </body>
 
 </html>

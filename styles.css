@@ -1,0 +1,19 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.heading-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background-color: #252626;
+}
+
+.heading{
+    color: yellow;
+    font-family: Doto, sans-serif;
+    font-size: 3rem;
+
+}
